@@ -1,0 +1,24 @@
+Sitio web,HTTPS activo,Dominio valido,CA confiable,Vigente,Version TLS,Certificadora,Fecha expiracion,Resultado
+google.com,SI,NO,NO,NO,TLSv1.3,N/A,N/A,PARCIAL
+wikipedia.org,SI,NO,NO,NO,TLSv1.3,N/A,N/A,PARCIAL
+github.com,SI,NO,NO,NO,TLSv1.3,N/A,N/A,PARCIAL
+youtube.com,SI,NO,NO,NO,TLSv1.3,N/A,N/A,PARCIAL
+facebook.com,SI,NO,NO,NO,TLSv1.3,N/A,N/A,PARCIAL
+twitter.com,SI,NO,NO,NO,TLSv1.3,N/A,N/A,PARCIAL
+amazon.com,SI,NO,NO,NO,TLSv1.3,N/A,N/A,PARCIAL
+netflix.com,SI,NO,NO,NO,TLSv1.3,N/A,N/A,PARCIAL
+microsoft.com,SI,NO,NO,NO,TLSv1.3,N/A,N/A,PARCIAL
+apple.com,SI,NO,NO,NO,TLSv1.3,N/A,N/A,PARCIAL
+linkedin.com,SI,NO,NO,NO,TLSv1.3,N/A,N/A,PARCIAL
+instagram.com,SI,NO,NO,NO,TLSv1.3,N/A,N/A,PARCIAL
+paypal.com,SI,NO,NO,NO,TLSv1.3,N/A,N/A,PARCIAL
+reddit.com,SI,NO,NO,NO,TLSv1.3,N/A,N/A,PARCIAL
+stackoverflow.com,SI,NO,NO,NO,TLSv1.3,N/A,N/A,PARCIAL
+jkanime.net,SI,NO,NO,NO,TLSv1.3,N/A,N/A,PARCIAL
+
+RESUMEN,,,,,,,,
+Fecha de analisis,2026-03-22 14:19
+Total sitios,16
+Validos,0
+Parciales,16
+En riesgo,0
